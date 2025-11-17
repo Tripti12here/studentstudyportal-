@@ -1,2 +1,6 @@
-# studentstudyportal-
-A simple and user-friendly Django-based study management system that allows students to register, log in, manage notes, track tasks, and organize study material.
+pip install django
+pip install youtubesearchpython
+pip install wikipedia
+pip install requests
+
+python manage.py runserver
