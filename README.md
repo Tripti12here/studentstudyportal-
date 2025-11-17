@@ -10,7 +10,7 @@ You need **Python 3.x** installed on your system.
 
 1.  **Clone the Repository:**
     ```bash
-    git clone []
+    git clone [https://github.com/Tripti12here/studentstudyportal-]
     cd [cd Studentstudyportal]
     ```
 
